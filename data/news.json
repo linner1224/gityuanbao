@@ -1,5 +1,209 @@
 [
   {
+    "id": "37ac01edf7832f72397b",
+    "sourceId": "techcrunch-ai",
+    "sourceName": "TechCrunch AI",
+    "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+    "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+    "summary": "Perplexity's pivot to enterprise AI is working.",
+    "originalUrl": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia",
+    "publishedAt": "2026-12-14T20:41:52Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
+    "contentAttribution": "source-feed"
+  },
+  {
+    "id": "ae9ac583d7aa1af7bfb1",
+    "sourceId": "openai-blog",
+    "sourceName": "OpenAI 官方博客",
+    "sourceUrl": "https://openai.com/blog/",
+    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+    "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+    "originalUrl": "https://openai.com/index/norad-tracks-santa-2026",
+    "publishedAt": "2026-12-14T20:00:00Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
+    "contentAttribution": "source-feed"
+  },
+  {
+    "id": "98efe3b8db94ec0926e8",
+    "sourceId": "techcrunch-ai",
+    "sourceName": "TechCrunch AI",
+    "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+    "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+    "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+    "originalUrl": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use",
+    "publishedAt": "2026-12-14T19:38:11Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
+    "contentAttribution": "source-feed"
+  },
+  {
+    "id": "7858904ef44480796e15",
+    "sourceId": "techcrunch-ai",
+    "sourceName": "TechCrunch AI",
+    "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+    "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+    "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+    "originalUrl": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update",
+    "publishedAt": "2026-12-14T19:32:28Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
+    "contentAttribution": "source-feed"
+  },
+  {
+    "id": "4c7cd55c9aea9b488f05",
+    "sourceId": "openai-blog",
+    "sourceName": "OpenAI 官方博客",
+    "sourceUrl": "https://openai.com/blog/",
+    "title": "Meet Skydive",
+    "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+    "originalUrl": "https://openai.com/index/meet-skydive",
+    "publishedAt": "2026-12-14T18:00:00Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
+    "contentAttribution": "source-feed"
+  },
+  {
+    "id": "0d3da93f58cc35ad7546",
+    "sourceId": "techcrunch-ai",
+    "sourceName": "TechCrunch AI",
+    "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+    "title": "Google’s new Gemini agent takes on Muse and Instinct",
+    "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+    "originalUrl": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct",
+    "publishedAt": "2026-12-14T17:00:00Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
+    "contentAttribution": "source-feed"
+  },
+  {
+    "id": "b4fb36f009be3a09495d",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "sourceUrl": "https://www.qbitai.com/",
+    "title": "2万+大学生涌入CANN开源社区搞开发",
+    "summary": "调库侠的尽头是手搓算子",
+    "originalUrl": "https://www.qbitai.com/2026/12/517230.html",
+    "publishedAt": "2026-12-14T08:29:25Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
+    "contentAttribution": "source-feed"
+  },
+  {
+    "id": "4fdc90436a02b7b384c3",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "sourceUrl": "https://www.qbitai.com/",
+    "title": "00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力",
+    "summary": "12月14日，B站「build in bilibili·AI创造公开赛」第二赛季公布首期入围黑马榜。",
+    "originalUrl": "https://www.qbitai.com/2026/12/517224.html",
+    "publishedAt": "2026-12-14T07:38:20Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
+    "contentAttribution": "source-feed"
+  },
+  {
+    "id": "9e5b39f7338aab2fa419",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "sourceUrl": "https://www.qbitai.com/",
+    "title": "蚂蚁顾进杰：医疗模型的真正考场不在榜单｜MEET2027",
+    "summary": "“智效比”是模型落地的关键",
+    "originalUrl": "https://www.qbitai.com/2026/12/517194.html",
+    "publishedAt": "2026-12-14T07:28:29Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
+    "contentAttribution": "source-feed"
+  },
+  {
+    "id": "8223577667273d968fd5",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "sourceUrl": "https://www.qbitai.com/",
+    "title": "百曜科技半年内完成四轮融资，启动“登月计划”攻克虚拟细胞三座大山",
+    "summary": "2026 年 12 月 14 日，百曜科技宣布完成连续两轮融资",
+    "originalUrl": "https://www.qbitai.com/2026/12/517193.html",
+    "publishedAt": "2026-12-14T07:27:50Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
+    "contentAttribution": "source-feed"
+  },
+  {
+    "id": "926ea71ea8398960866e",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "sourceUrl": "https://www.qbitai.com/",
+    "title": "全球最小量产全彩光引擎仅 0.15 cm³，雷鸟创新发布第四代彩色光学系统",
+    "summary": "12 月 11 日，全球领先的消费级 AR 品牌雷鸟创新举办「雷鸟 iO 系列技术发布会」，正式发布第四代彩色光学系统。",
+    "originalUrl": "https://www.qbitai.com/2026/12/517161.html",
+    "publishedAt": "2026-12-14T07:20:58Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
+    "contentAttribution": "source-feed"
+  },
+  {
+    "id": "b45cf298d78f511c759d",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "sourceUrl": "https://www.qbitai.com/",
+    "title": "RSI不止在模型层：算力底座也要从“人优化系统”走向“系统优化系统”丨无问芯穹@MEET2027",
+    "summary": "Infra要从GPU Maxxing转向Token Maxxing",
+    "originalUrl": "https://www.qbitai.com/2026/12/517135.html",
+    "publishedAt": "2026-12-14T07:10:12Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
+    "contentAttribution": "source-feed"
+  },
+  {
+    "id": "eaa86c9cce83a37747c5",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "sourceUrl": "https://www.qbitai.com/",
+    "title": "刚刚，TRAE上线Agent Team：打工人的三省六部",
+    "summary": "告别Session牢笼",
+    "originalUrl": "https://www.qbitai.com/2026/12/517110.html",
+    "publishedAt": "2026-12-14T06:40:07Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
+    "contentAttribution": "source-feed"
+  },
+  {
+    "id": "69a076dcbddb32ce7343",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "sourceUrl": "https://www.qbitai.com/",
+    "title": "华为托举，玛莎拉蒂借“尊界”重新豪华",
+    "summary": "新车国内直接挂“尊界”标",
+    "originalUrl": "https://www.qbitai.com/2026/12/517059.html",
+    "publishedAt": "2026-12-14T06:10:51Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
+    "contentAttribution": "source-feed"
+  },
+  {
+    "id": "2e8e6b6fc55909a76e51",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "sourceUrl": "https://www.qbitai.com/",
+    "title": "网易有道张艺：AI产品竞争正在向意图入口前移，语音交互将在未来两三年迎来关键拐点｜MEET2027",
+    "summary": "让Agent主动适应人的习惯",
+    "originalUrl": "https://www.qbitai.com/2026/12/517036.html",
+    "publishedAt": "2026-12-14T04:51:49Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
+    "contentAttribution": "source-feed"
+  },
+  {
+    "id": "8ff4435fb1fcc1d57db0",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "sourceUrl": "https://www.qbitai.com/",
+    "title": "即梦桌面端重磅上线，携手英特尔、联想，告别卡顿与无效等待",
+    "summary": "短剧与影像创作，持续拓展新的表达空间。创作者期待更顺畅的工作方式，把重心更多留给故事与画面本身。",
+    "originalUrl": "https://www.qbitai.com/2026/12/517024.html",
+    "publishedAt": "2026-12-14T04:36:32Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
+    "contentAttribution": "source-feed"
+  },
+  {
+    "id": "f1415a50216b81c4c208",
+    "sourceId": "openai-blog",
+    "sourceName": "OpenAI 官方博客",
+    "sourceUrl": "https://openai.com/blog/",
+    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+    "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+    "originalUrl": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+    "publishedAt": "2026-12-14T00:00:00Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
+    "contentAttribution": "source-feed"
+  },
+  {
     "id": "c73143dc928efe90a360",
     "sourceId": "techcrunch-ai",
     "sourceName": "TechCrunch AI",
@@ -8,7 +212,7 @@
     "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
     "originalUrl": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones",
     "publishedAt": "2026-12-13T21:51:05Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -20,7 +224,7 @@
     "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
     "originalUrl": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
     "publishedAt": "2026-12-13T19:33:17Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -36,6 +240,18 @@
     "contentAttribution": "source-feed"
   },
   {
+    "id": "dc1263930e573ef2bd15",
+    "sourceId": "techcrunch-ai",
+    "sourceName": "TechCrunch AI",
+    "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
+    "title": "There’s more to the AI viking slop that’s circulating on the internet",
+    "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+    "originalUrl": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet",
+    "publishedAt": "2026-12-13T16:00:00Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
+    "contentAttribution": "source-feed"
+  },
+  {
     "id": "d19e5fc74e3eabf284b3",
     "sourceId": "techcrunch-ai",
     "sourceName": "TechCrunch AI",
@@ -44,7 +260,7 @@
     "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
     "originalUrl": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks",
     "publishedAt": "2026-12-13T15:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -136,11 +352,11 @@
     "sourceId": "techcrunch-ai",
     "sourceName": "TechCrunch AI",
     "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
-    "title": "Google may have paused its work with data labeling startup Mercor",
+    "title": "Google may have paused its work with data-labeling startup Mercor",
     "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
     "originalUrl": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor",
     "publishedAt": "2026-12-12T20:50:56Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -152,7 +368,7 @@
     "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
     "originalUrl": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
     "publishedAt": "2026-12-12T18:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -164,7 +380,7 @@
     "summary": "OpenAI reportedly missed most of its revenue targets in November.",
     "originalUrl": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
     "publishedAt": "2026-12-12T17:27:55Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -224,7 +440,7 @@
     "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
     "originalUrl": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot",
     "publishedAt": "2026-12-12T00:11:21Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -236,7 +452,7 @@
     "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
     "originalUrl": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints",
     "publishedAt": "2026-12-11T20:57:05Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -248,7 +464,7 @@
     "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
     "originalUrl": "https://openai.com/index/introducing-gpt-6-3-astra",
     "publishedAt": "2026-12-11T19:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -260,7 +476,7 @@
     "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
     "originalUrl": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers",
     "publishedAt": "2026-12-11T16:10:27Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -272,7 +488,7 @@
     "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
     "originalUrl": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai",
     "publishedAt": "2026-12-11T16:05:06Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -284,7 +500,7 @@
     "summary": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
     "originalUrl": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress",
     "publishedAt": "2026-12-11T15:59:27Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -356,7 +572,7 @@
     "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
     "originalUrl": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal",
     "publishedAt": "2026-12-11T07:41:20Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -428,7 +644,7 @@
     "summary": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
     "originalUrl": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely",
     "publishedAt": "2026-12-11T00:55:42Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -440,7 +656,7 @@
     "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
     "originalUrl": "https://openai.com/business/customer-stories/mozilla-firefox-security",
     "publishedAt": "2026-12-11T00:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -452,7 +668,7 @@
     "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
     "originalUrl": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion",
     "publishedAt": "2026-12-10T21:20:03Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -464,7 +680,7 @@
     "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
     "originalUrl": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development",
     "publishedAt": "2026-12-10T21:14:59Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -524,7 +740,7 @@
     "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
     "originalUrl": "https://openai.com/index/investing-in-san-francisco-housing",
     "publishedAt": "2026-12-10T15:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -548,7 +764,7 @@
     "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
     "originalUrl": "https://openai.com/index/honoring-human-rights-defenders",
     "publishedAt": "2026-12-10T14:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -572,7 +788,7 @@
     "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
     "originalUrl": "https://openai.com/policies/au-privacy-information",
     "publishedAt": "2026-12-10T12:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -620,7 +836,7 @@
     "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
     "originalUrl": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
     "publishedAt": "2026-12-10T08:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -800,7 +1016,7 @@
     "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
     "originalUrl": "https://openai.com/index/violence-interventions-in-chatgpt",
     "publishedAt": "2026-12-09T18:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -860,7 +1076,7 @@
     "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
     "originalUrl": "https://openai.com/index/mazda-openai-automotive-design-astra",
     "publishedAt": "2026-12-09T16:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -992,7 +1208,7 @@
     "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
     "originalUrl": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
     "publishedAt": "2026-12-09T09:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -1136,7 +1352,7 @@
     "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
     "originalUrl": "https://openai.com/index/vulnerability-response-with-ai",
     "publishedAt": "2026-12-08T18:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -1304,7 +1520,7 @@
     "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
     "originalUrl": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
     "publishedAt": "2026-12-08T08:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -1328,7 +1544,7 @@
     "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
     "originalUrl": "https://openai.com/index/millennium-expands-openai-access",
     "publishedAt": "2026-12-08T05:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -1808,7 +2024,7 @@
     "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
     "originalUrl": "https://openai.com/index/joint-statement-recent-advances-cryptography",
     "publishedAt": "2026-12-05T09:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -1952,7 +2168,7 @@
     "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
     "originalUrl": "https://openai.com/index/expanding-ai-access-california-government",
     "publishedAt": "2026-12-04T16:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -2096,7 +2312,7 @@
     "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
     "originalUrl": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
     "publishedAt": "2026-12-04T00:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -2216,7 +2432,7 @@
     "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
     "originalUrl": "https://openai.com/business/customer-stories/intuit",
     "publishedAt": "2026-12-03T14:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -2252,7 +2468,7 @@
     "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
     "originalUrl": "https://openai.com/index/how-we-measure-alignment",
     "publishedAt": "2026-12-03T12:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -2264,7 +2480,7 @@
     "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
     "originalUrl": "https://openai.com/business/customer-stories/pillsbury",
     "publishedAt": "2026-12-03T08:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -2348,7 +2564,7 @@
     "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
     "originalUrl": "https://openai.com/index/the-demand-for-frontier-intelligence",
     "publishedAt": "2026-12-02T20:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -2360,7 +2576,7 @@
     "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
     "originalUrl": "https://openai.com/business/customer-stories/leave-a-nest",
     "publishedAt": "2026-12-02T20:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -2460,42 +2676,6 @@
     "contentAttribution": "source-feed"
   },
   {
-    "id": "63925b10cfe14deaddad",
-    "sourceId": "techcrunch-ai",
-    "sourceName": "TechCrunch AI",
-    "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
-    "title": "Motional goes driverless in Las Vegas",
-    "summary": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.",
-    "originalUrl": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas",
-    "publishedAt": "2026-12-02T13:00:00Z",
-    "collectedAt": "2026-12-03T04:25:09.882990Z",
-    "contentAttribution": "source-feed"
-  },
-  {
-    "id": "2c39e362c7129f04837d",
-    "sourceId": "techcrunch-ai",
-    "sourceName": "TechCrunch AI",
-    "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
-    "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
-    "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent research.",
-    "originalUrl": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents",
-    "publishedAt": "2026-12-02T13:00:00Z",
-    "collectedAt": "2026-12-03T04:25:09.882990Z",
-    "contentAttribution": "source-feed"
-  },
-  {
-    "id": "e9d319e92d6272520834",
-    "sourceId": "qbitai",
-    "sourceName": "量子位",
-    "sourceUrl": "https://www.qbitai.com/",
-    "title": "先把名单摆上桌｜12月的成都，藏着中国AI超硬的一张牌",
-    "summary": "一次性看懂中国人工智能的全貌",
-    "originalUrl": "https://www.qbitai.com/2026/12/514512.html",
-    "publishedAt": "2026-12-02T09:03:48Z",
-    "collectedAt": "2026-12-04T05:24:03.501611Z",
-    "contentAttribution": "source-feed"
-  },
-  {
     "id": "042f12c9a6dd55437b58",
     "sourceId": "openai-blog",
     "sourceName": "OpenAI 官方博客",
@@ -2504,79 +2684,7 @@
     "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
     "originalUrl": "https://openai.com/index/joint-statement-post-quantum-cryptography",
     "publishedAt": "2026-12-02T08:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
-    "contentAttribution": "source-feed"
-  },
-  {
-    "id": "09e70f9ec2f03b43c01c",
-    "sourceId": "qbitai",
-    "sourceName": "量子位",
-    "sourceUrl": "https://www.qbitai.com/",
-    "title": "啥？连影视飓风也开始做benchmark了？",
-    "summary": "",
-    "originalUrl": "https://www.qbitai.com/2026/12/514496.html",
-    "publishedAt": "2026-12-02T06:44:06Z",
-    "collectedAt": "2026-12-04T05:24:03.501611Z",
-    "contentAttribution": "source-feed"
-  },
-  {
-    "id": "012d30b80356ae915d9c",
-    "sourceId": "qbitai",
-    "sourceName": "量子位",
-    "sourceUrl": "https://www.qbitai.com/",
-    "title": "物理AI数据供应迈向规模化，元点科技全球首发Matrix OS 1.0",
-    "summary": "元点科技（SCALEFORCE）在北京举办“元点物理AI操作系统Matrix OS 1.0发布”主题发布会",
-    "originalUrl": "https://www.qbitai.com/2026/12/514476.html",
-    "publishedAt": "2026-12-02T06:36:55Z",
-    "collectedAt": "2026-12-04T05:24:03.501611Z",
-    "contentAttribution": "source-feed"
-  },
-  {
-    "id": "ee19bb4c5cb584acacaf",
-    "sourceId": "qbitai",
-    "sourceName": "量子位",
-    "sourceUrl": "https://www.qbitai.com/",
-    "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
-    "summary": "万亿参数，2200 Token/s",
-    "originalUrl": "https://www.qbitai.com/2026/12/514404.html",
-    "publishedAt": "2026-12-02T06:22:10Z",
-    "collectedAt": "2026-12-04T05:24:03.501611Z",
-    "contentAttribution": "source-feed"
-  },
-  {
-    "id": "7edf3a1305c8c6b5eb4b",
-    "sourceId": "qbitai",
-    "sourceName": "量子位",
-    "sourceUrl": "https://www.qbitai.com/",
-    "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
-    "summary": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地",
-    "originalUrl": "https://www.qbitai.com/2026/12/514400.html",
-    "publishedAt": "2026-12-02T06:04:44Z",
-    "collectedAt": "2026-12-04T05:24:03.501611Z",
-    "contentAttribution": "source-feed"
-  },
-  {
-    "id": "a2dce180dfb27318dd9a",
-    "sourceId": "qbitai",
-    "sourceName": "量子位",
-    "sourceUrl": "https://www.qbitai.com/",
-    "title": "倒计时7天！一年一度的AI年度大戏，不要错过！",
-    "summary": "12月9日，锁定MEET2027智能未来大会",
-    "originalUrl": "https://www.qbitai.com/2026/12/514391.html",
-    "publishedAt": "2026-12-02T03:17:08Z",
-    "collectedAt": "2026-12-03T04:25:09.882990Z",
-    "contentAttribution": "source-feed"
-  },
-  {
-    "id": "a7f23494cffd63a660bc",
-    "sourceId": "qbitai",
-    "sourceName": "量子位",
-    "sourceUrl": "https://www.qbitai.com/",
-    "title": "蔚来盈利不再是新闻，但这季度投资长鑫多赚了8.4亿",
-    "summary": "李斌：蔚来在国内还有翻倍空间",
-    "originalUrl": "https://www.qbitai.com/2026/12/514369.html",
-    "publishedAt": "2026-12-02T02:10:47Z",
-    "collectedAt": "2026-12-03T04:25:09.882990Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -2588,19 +2696,7 @@
     "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
     "originalUrl": "https://openai.com/index/expanding-our-salesforce-partnership",
     "publishedAt": "2026-12-02T01:05:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
-    "contentAttribution": "source-feed"
-  },
-  {
-    "id": "66736116d738832a5253",
-    "sourceId": "qbitai",
-    "sourceName": "量子位",
-    "sourceUrl": "https://www.qbitai.com/",
-    "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
-    "summary": "明年要把72颗Rubin送进太空",
-    "originalUrl": "https://www.qbitai.com/2026/12/514331.html",
-    "publishedAt": "2026-12-02T00:05:16Z",
-    "collectedAt": "2026-12-03T04:25:09.882990Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -2612,7 +2708,7 @@
     "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
     "originalUrl": "https://openai.com/business/customer-stories/godaddy",
     "publishedAt": "2026-12-02T00:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -2624,7 +2720,7 @@
     "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
     "originalUrl": "https://openai.com/business/customer-stories/momentic",
     "publishedAt": "2026-12-02T00:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -2636,43 +2732,7 @@
     "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
     "originalUrl": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
     "publishedAt": "2026-12-02T00:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
-    "contentAttribution": "source-feed"
-  },
-  {
-    "id": "de3259bbdf65ad829a9b",
-    "sourceId": "techcrunch-ai",
-    "sourceName": "TechCrunch AI",
-    "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
-    "title": "The unfolding Jensen Huang scandal: a timeline",
-    "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-    "originalUrl": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline",
-    "publishedAt": "2026-12-01T23:45:58Z",
-    "collectedAt": "2026-12-03T04:25:09.882990Z",
-    "contentAttribution": "source-feed"
-  },
-  {
-    "id": "02d8b04cb1f6339db4e9",
-    "sourceId": "techcrunch-ai",
-    "sourceName": "TechCrunch AI",
-    "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
-    "title": "You can now use Claude by talking to your Apple Watch",
-    "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
-    "originalUrl": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch",
-    "publishedAt": "2026-12-01T23:25:16Z",
-    "collectedAt": "2026-12-03T04:25:09.882990Z",
-    "contentAttribution": "source-feed"
-  },
-  {
-    "id": "9e72ec15f40863da7ebb",
-    "sourceId": "techcrunch-ai",
-    "sourceName": "TechCrunch AI",
-    "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
-    "title": "SpaceX is planning to launch $19 billion of chips into space every year",
-    "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
-    "originalUrl": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year",
-    "publishedAt": "2026-12-01T21:31:12Z",
-    "collectedAt": "2026-12-03T04:25:09.882990Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -2684,31 +2744,7 @@
     "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
     "originalUrl": "https://openai.com/index/openai-aws-reinvent-2026",
     "publishedAt": "2026-12-01T16:30:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
-    "contentAttribution": "source-feed"
-  },
-  {
-    "id": "35c373c11bd2e0334cb9",
-    "sourceId": "qbitai",
-    "sourceName": "量子位",
-    "sourceUrl": "https://www.qbitai.com/",
-    "title": "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”",
-    "summary": "“造车不是主要瓶颈了”",
-    "originalUrl": "https://www.qbitai.com/2026/12/514312.html",
-    "publishedAt": "2026-12-01T15:03:19Z",
-    "collectedAt": "2026-12-03T04:25:09.882990Z",
-    "contentAttribution": "source-feed"
-  },
-  {
-    "id": "0f69151b9d116fa3553a",
-    "sourceId": "qbitai",
-    "sourceName": "量子位",
-    "sourceUrl": "https://www.qbitai.com/",
-    "title": "让怪兽在游戏中跳“闪身步”，总共分几步？",
-    "summary": "技术红利正在向建模之外的制作链条扩散。",
-    "originalUrl": "https://www.qbitai.com/2026/12/514272.html",
-    "publishedAt": "2026-12-01T13:33:08Z",
-    "collectedAt": "2026-12-03T04:25:09.882990Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -2720,7 +2756,7 @@
     "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
     "originalUrl": "https://openai.com/business/customer-stories/netomi-2026",
     "publishedAt": "2026-11-30T08:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -2732,7 +2768,7 @@
     "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
     "originalUrl": "https://openai.com/index/people-must-remain-in-control-of-the-future",
     "publishedAt": "2026-11-30T00:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -2744,7 +2780,7 @@
     "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
     "originalUrl": "https://openai.com/business/customer-stories/smart-biz-it-dots",
     "publishedAt": "2026-11-30T00:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -2756,7 +2792,7 @@
     "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
     "originalUrl": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
     "publishedAt": "2026-11-24T13:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -2768,7 +2804,7 @@
     "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
     "originalUrl": "https://openai.com/index/searching-for-distant-planets-with-astra",
     "publishedAt": "2026-11-24T11:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -2780,7 +2816,7 @@
     "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
     "originalUrl": "https://openai.com/business/customer-stories/intentful-dots",
     "publishedAt": "2026-11-24T00:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -2792,7 +2828,7 @@
     "summary": "",
     "originalUrl": "https://openai.com/business/customer-stories/ifood",
     "publishedAt": "2026-11-24T00:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -2804,7 +2840,7 @@
     "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
     "originalUrl": "https://openai.com/business/customer-stories/clay-plugins-openai",
     "publishedAt": "2026-11-24T00:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -2816,7 +2852,7 @@
     "summary": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
     "originalUrl": "https://openai.com/index/introducing-shirudo",
     "publishedAt": "2026-11-23T21:20:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -2828,7 +2864,7 @@
     "summary": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.",
     "originalUrl": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
     "publishedAt": "2026-11-23T08:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -2840,7 +2876,7 @@
     "summary": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
     "originalUrl": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
     "publishedAt": "2026-11-23T08:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -2852,7 +2888,7 @@
     "summary": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
     "originalUrl": "https://openai.com/index/perplexity-and-intelligence",
     "publishedAt": "2026-11-22T00:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -2864,7 +2900,7 @@
     "summary": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
     "originalUrl": "https://openai.com/index/combatting-adversarial-distillation",
     "publishedAt": "2026-11-20T10:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -2876,7 +2912,7 @@
     "summary": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.",
     "originalUrl": "https://openai.com/business/customer-stories/hebbia",
     "publishedAt": "2026-11-20T00:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -2888,7 +2924,7 @@
     "summary": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery.",
     "originalUrl": "https://openai.com/index/introducing-medchembench",
     "publishedAt": "2026-11-20T00:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -2900,7 +2936,7 @@
     "summary": "Learn how OpenAI built the Performance Factory, a system of Codex-powered workflows that finds and fixes performance issues to help keep ChatGPT fast.",
     "originalUrl": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
     "publishedAt": "2026-11-19T08:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -2912,7 +2948,7 @@
     "summary": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
     "originalUrl": "https://openai.com/business/learn/deploying-daybreak-red",
     "publishedAt": "2026-11-19T00:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -2924,7 +2960,7 @@
     "summary": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
     "originalUrl": "https://openai.com/business/learn/pr-scans-demo",
     "publishedAt": "2026-11-19T00:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -2936,7 +2972,7 @@
     "summary": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
     "originalUrl": "https://openai.com/business/learn/codex-security-plugin-demo",
     "publishedAt": "2026-11-19T00:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -2948,7 +2984,7 @@
     "summary": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
     "originalUrl": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
     "publishedAt": "2026-11-19T00:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -2960,7 +2996,7 @@
     "summary": "Dean Ball, Head of Strategic Futures at OpenAI, examines how more capable AI could reshape society and how people can retain control of their institutions.",
     "originalUrl": "https://openai.com/index/the-silent-consensus",
     "publishedAt": "2026-11-18T10:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -2972,7 +3008,7 @@
     "summary": "See how Codex runs commands on your machine while enforcing the filesystem and network limits you control across macOS, Linux, and Windows.",
     "originalUrl": "https://openai.com/index/inside-the-codex-sandbox",
     "publishedAt": "2026-11-18T08:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -2984,7 +3020,7 @@
     "summary": "OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement.",
     "originalUrl": "https://openai.com/index/research-acceleration-jagged-frontier",
     "publishedAt": "2026-11-18T08:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -2996,7 +3032,7 @@
     "summary": "Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis. Early use by executives helped drive adoption.",
     "originalUrl": "https://openai.com/business/customer-stories/sumitomo-life",
     "publishedAt": "2026-11-18T08:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -3008,7 +3044,7 @@
     "summary": "OpenAI explains how it manages frontier AI risk from training through deployment with model alignment, sandboxing, blocking safeguards, and monitoring.",
     "originalUrl": "https://openai.com/index/managing-frontier-ai-risk",
     "publishedAt": "2026-11-18T06:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -3020,7 +3056,7 @@
     "summary": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories.",
     "originalUrl": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
     "publishedAt": "2026-11-18T00:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -3032,7 +3068,7 @@
     "summary": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra.",
     "originalUrl": "https://openai.com/index/advancing-chip-design-with-our-models",
     "publishedAt": "2026-11-18T00:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -3044,7 +3080,7 @@
     "summary": "Introducing GPT‑6.2 Astra and Sol, with better professional outputs, coding, computer use, and efficiency at lower cost across ChatGPT Work, Codex, and the API.",
     "originalUrl": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
     "publishedAt": "2026-11-17T17:45:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -3056,7 +3092,7 @@
     "summary": "Explore the new Sales plugin and 30+ new and expanded partner plugins in ChatGPT to research prospects, prepare pitches, update your CRM, and move deals forward.",
     "originalUrl": "https://openai.com/index/introducing-chatgpt-for-sales",
     "publishedAt": "2026-11-17T08:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -3068,7 +3104,7 @@
     "summary": "How OpenAI is working with NATO and allied cyber agencies to help trusted defenders find vulnerabilities, test fixes and protect essential systems.",
     "originalUrl": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
     "publishedAt": "2026-11-17T00:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -3080,7 +3116,7 @@
     "summary": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
     "originalUrl": "https://openai.com/index/introducing-openai-for-chile",
     "publishedAt": "2026-11-17T00:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -3092,7 +3128,7 @@
     "summary": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.",
     "originalUrl": "https://openai.com/index/astra-law-6-2",
     "publishedAt": "2026-11-17T00:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -3104,7 +3140,7 @@
     "summary": "We’re expanding our ChatGPT for Academic Researchers program to offer 200,000 researchers worldwide free access to our frontier models.",
     "originalUrl": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
     "publishedAt": "2026-11-16T17:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -3116,7 +3152,7 @@
     "summary": "New tools, practical guidance, and partnerships will help prevent, detect and respond to online child sexual exploitation and abuse.",
     "originalUrl": "https://openai.com/index/strengthening-online-child-safety",
     "publishedAt": "2026-11-16T17:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -3128,7 +3164,7 @@
     "summary": "Explore how more than 1,800 scientists use ChatGPT in research. See findings on daily workflows, reported productivity, and expectations for discovery.",
     "originalUrl": "https://openai.com/index/science-at-the-frontier",
     "publishedAt": "2026-11-16T12:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -3140,7 +3176,7 @@
     "summary": "Discover how Revolut uses OpenAI models and Codex to cut coding time by 30–60%, scale financial crime investigations, and innovate without compromising security.",
     "originalUrl": "https://openai.com/business/customer-stories/revolut",
     "publishedAt": "2026-11-16T09:30:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -3152,7 +3188,7 @@
     "summary": "LVMH’s Media Division and OpenAI announce a partnership to support journalism with AI and make its publications more accessible through ChatGPT.",
     "originalUrl": "https://openai.com/index/lvmh-media-division-partnership",
     "publishedAt": "2026-11-16T09:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -3164,7 +3200,7 @@
     "summary": "OpenAI begins embedded assessments with Apollo Research, METR, and Transluce, and Goodfire to independently evaluate model alignment, safeguards, and monitoring systems.",
     "originalUrl": "https://openai.com/index/our-first-phase-of-embedded-assessments",
     "publishedAt": "2026-11-16T08:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -3176,7 +3212,7 @@
     "summary": "",
     "originalUrl": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
     "publishedAt": "2026-11-16T06:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -3188,7 +3224,7 @@
     "summary": "Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done.",
     "originalUrl": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
     "publishedAt": "2026-11-16T06:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -3200,7 +3236,7 @@
     "summary": "The King’s Trust and OpenAI launch a £1m partnership to help up to 25,000 young people across the UK build practical AI skills for work.",
     "originalUrl": "https://openai.com/index/the-kings-trust-and-openai",
     "publishedAt": "2026-11-16T00:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -3212,7 +3248,7 @@
     "summary": "Dots deliver launch reports unprompted, flag issues people might miss, and talk through upcoming meetings on the commute to work.",
     "originalUrl": "https://openai.com/business/customer-stories/holiday-extras-dots",
     "publishedAt": "2026-11-16T00:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -3224,7 +3260,7 @@
     "summary": "Explore a candidate nonperturbative lattice definition of the Standard Model and how GPT-6 Astra helped turn the idea into a detailed proof.",
     "originalUrl": "https://openai.com/index/step-toward-defining-the-standard-model",
     "publishedAt": "2026-11-15T22:00:01Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -3236,7 +3272,7 @@
     "summary": "The OpenAI science blog shares new findings, practical methods, and firsthand accounts from researchers using AI to advance scientific discovery.",
     "originalUrl": "https://openai.com/index/our-new-blog-for-science",
     "publishedAt": "2026-11-15T22:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -3248,7 +3284,7 @@
     "summary": "Introducing ChatGPT Wallet, a secure way for agents in ChatGPT Work, Codex, and dots to complete purchases with user approval and existing card protections.",
     "originalUrl": "https://openai.com/index/introducing-chatgpt-wallet",
     "publishedAt": "2026-11-13T15:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -3260,7 +3296,7 @@
     "summary": "Shield uses OpenAI to help IT technicians hand off work in legacy portals. Its Forge agents navigate systems so technicians can focus on issues needing their judgment.",
     "originalUrl": "https://openai.com/business/customer-stories/shield",
     "publishedAt": "2026-11-13T08:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -3284,7 +3320,7 @@
     "summary": "Built primarily on OpenAI models, Amplitude’s proactive product agent, Wave, identifies what to build, helps teams ship changes with coding agents, and measures the impact.",
     "originalUrl": "https://openai.com/business/customer-stories/amplitude",
     "publishedAt": "2026-11-12T20:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -3296,7 +3332,7 @@
     "summary": "Gondola helps creatives get credit and get hired, with Codex raising its lead engineer’s output by 50% and ChatGPT simplifying daily work.",
     "originalUrl": "https://openai.com/business/customer-stories/gondola",
     "publishedAt": "2026-11-12T12:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -3308,7 +3344,7 @@
     "summary": "With Codex, Holiday Extras is turning customer expertise into better apps, higher booking conversion and new possibilities for growth.",
     "originalUrl": "https://openai.com/business/customer-stories/holidays-extras-codex",
     "publishedAt": "2026-11-12T09:30:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -3320,7 +3356,7 @@
     "summary": "A conversation with Sam Nickless, Partner and Chief Executive Officer at Gilbert + Tobin.",
     "originalUrl": "https://openai.com/index/gilbert-tobin-sam-nickless",
     "publishedAt": "2026-11-12T00:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -3332,7 +3368,7 @@
     "summary": "OpenAI commits $2 million to research on AI and children’s safety. The work supports shared tools to measure risks and opportunities for young people.",
     "originalUrl": "https://openai.com/index/children-first-declaration",
     "publishedAt": "2026-11-12T00:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -3344,7 +3380,7 @@
     "summary": "Aleph selected as ChatGPT Ads’ exclusive reseller in 44 countries to offer local invoicing, in-person support and local market expertise to brands and agencies",
     "originalUrl": "https://openai.com/ads/blog/chatgpt-ads-increases-its-market-presence",
     "publishedAt": "2026-11-12T00:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -3356,7 +3392,7 @@
     "summary": "More than 20,000 veterans and transitioning service members have claimed a free year of ChatGPT Plus. See how they use it to prepare for civilian careers.",
     "originalUrl": "https://openai.com/index/chatgpt-plus-for-veterans",
     "publishedAt": "2026-11-11T08:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -3368,7 +3404,7 @@
     "summary": "JioStar’s Vijay Seshadri explains AI discovery at 500M-user scale. Read his lessons on evals, guardrails, and taking AI into production.",
     "originalUrl": "https://openai.com/index/jiostar-vijay-seshadri",
     "publishedAt": "2026-11-11T00:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -3380,7 +3416,7 @@
     "summary": "OpenAI Academy is bringing free, hands-on ChatGPT workshops to caregivers in five U.S. cities, helping them build practical AI skills for everyday life.",
     "originalUrl": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life",
     "publishedAt": "2026-11-10T12:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -3392,7 +3428,7 @@
     "summary": "Manage your business information, get insights about how your business shows up, and turn interest into action in ChatGPT.",
     "originalUrl": "https://openai.com/index/introducing-businesses-chatgpt",
     "publishedAt": "2026-11-10T10:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -3404,7 +3440,7 @@
     "summary": "New ThinkYoung research and lessons from OpenAI’s EMEA education partnerships on supporting teachers, AI literacy, and independent learning.",
     "originalUrl": "https://openai.com/index/closing-ai-guidance-gap-education",
     "publishedAt": "2026-11-10T09:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -3416,7 +3452,7 @@
     "summary": "Discover how Singapore Airlines uses OpenAI models and API to enhance customer support, travel discovery, and employee productivity, doubling CSAT for its Kris chatbot.",
     "originalUrl": "https://openai.com/index/singapore-airlines-travel-work",
     "publishedAt": "2026-11-10T08:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -3428,7 +3464,7 @@
     "summary": "New research from OpenAI and Upwork finds shifting demand for freelance work, new skill combinations, and larger budgets and more hours for AI-related projects.",
     "originalUrl": "https://openai.com/index/ai-effect-on-freelance-work",
     "publishedAt": "2026-11-10T07:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -3440,7 +3476,7 @@
     "summary": "Cogent combines OpenAI models with enterprise context to help automatically remediate vulnerabilities with agents.",
     "originalUrl": "https://openai.com/index/cogent-security",
     "publishedAt": "2026-11-10T00:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -3452,7 +3488,7 @@
     "summary": "ChatGPT Enterprise is now available through AWS Marketplace, helping organizations simplify procurement through existing AWS purchasing and billing relationships.",
     "originalUrl": "https://openai.com/index/chatgpt-enterprise-aws-marketplace",
     "publishedAt": "2026-11-09T19:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -3464,7 +3500,7 @@
     "summary": "Learn how OpenAI’s Control Room tracks model workloads across our research infrastructure and can rapidly stop them when safety or security concerns arise.",
     "originalUrl": "https://openai.com/index/control-room",
     "publishedAt": "2026-11-09T13:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -3476,7 +3512,7 @@
     "summary": "Kuken Industries uses the OpenAI API to search 70 years of cooling tower drawings. Engineers can find the drawing for a repair in 4.5 minutes, down from nearly an hour.",
     "originalUrl": "https://openai.com/index/kuken",
     "publishedAt": "2026-11-09T08:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -3488,7 +3524,7 @@
     "summary": "CodeRabbit uses OpenAI models to govern and trust AI-generated code and Codex to ship 20 times more software with the same engineering team.",
     "originalUrl": "https://openai.com/index/coderabbit-codex-daybreak",
     "publishedAt": "2026-11-09T08:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -3500,7 +3536,7 @@
     "summary": "Small business owners preparing for a launch or an event often know what they want to accomplish before they know what to print. VistaPrint uses ChatGPT Ads to show how products like signs and branded merchandise can help them get the word out.",
     "originalUrl": "https://openai.com/ads/customers/vistaprint",
     "publishedAt": "2026-11-09T00:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -3512,7 +3548,7 @@
     "summary": "OpenAI is partnering with Hacktron to find vulnerabilities, test connections with third-party services, and strengthen defenses with frontier AI.",
     "originalUrl": "https://openai.com/index/partnering-with-hacktron",
     "publishedAt": "2026-11-06T08:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -3524,7 +3560,7 @@
     "summary": "OpenAI introduces BioBasicsBench, a 100-task benchmark measuring how well AI agents interpret raw experimental data and handle everyday wet-lab science.",
     "originalUrl": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
     "publishedAt": "2026-11-06T00:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -3536,7 +3572,7 @@
     "summary": "Cult.fit is using Codex to help teams across functions build tools, move faster, and change how work gets done.",
     "originalUrl": "https://openai.com/index/cultfit-builds-with-codex",
     "publishedAt": "2026-11-05T20:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -3548,7 +3584,7 @@
     "summary": "Australian universities are expanding access to ChatGPT and bringing AI into teaching and learning to prepare students for an AI-enabled workforce.",
     "originalUrl": "https://openai.com/index/australian-universities-ai-native-graduates",
     "publishedAt": "2026-11-05T17:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   },
   {
@@ -3560,43 +3596,7 @@
     "summary": "Introducing GPT‑6 Cyber, OpenAI’s cybersecurity model for finding exploitable vulnerabilities and developing fixes, trained to stay within authorized scope.",
     "originalUrl": "https://openai.com/index/introducing-gpt-6-cyber",
     "publishedAt": "2026-11-05T09:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
-    "contentAttribution": "source-feed"
-  },
-  {
-    "id": "1e42e52fcdf9d95dde18",
-    "sourceId": "openai-blog",
-    "sourceName": "OpenAI 官方博客",
-    "sourceUrl": "https://openai.com/blog/",
-    "title": "Merge builds product and business tools with OpenAI technology",
-    "summary": "Merge uses GPT-6 Astra, ChatGPT, and Codex to review product code and support marketing. Its teams also use AI to plan executive dinners and prepare sales updates.",
-    "originalUrl": "https://openai.com/index/merge-builds-with-openai",
-    "publishedAt": "2026-11-05T08:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
-    "contentAttribution": "source-feed"
-  },
-  {
-    "id": "29e2090d2206b4c36d39",
-    "sourceId": "openai-blog",
-    "sourceName": "OpenAI 官方博客",
-    "sourceUrl": "https://openai.com/blog/",
-    "title": "Setting a new standard for responsible AI infrastructure",
-    "summary": "OpenAI introduces its National Community Compact and Compute Campus Policy Blueprint to protect local resources, create jobs, and guide responsible AI infrastructure development.",
-    "originalUrl": "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure",
-    "publishedAt": "2026-11-05T02:00:00Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
-    "contentAttribution": "source-feed"
-  },
-  {
-    "id": "0ab19e6c5ae2d12d28d3",
-    "sourceId": "openai-blog",
-    "sourceName": "OpenAI 官方博客",
-    "sourceUrl": "https://openai.com/blog/",
-    "title": "Flipsnack grows product signups with conversion optimization",
-    "summary": "Flipsnack focused its ChatGPT Ads campaigns on getting people to try its product, growing registrations while lowering the cost per signup.",
-    "originalUrl": "https://openai.com/ads/customers/flipsnack",
-    "publishedAt": "2026-11-05T00:45:15Z",
-    "collectedAt": "2026-12-14T04:44:16.735612Z",
+    "collectedAt": "2026-12-14T21:46:23.057563Z",
     "contentAttribution": "source-feed"
   }
 ]
